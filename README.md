@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**28** solved · 28 problems · 0 labs · 0 math · 0 intuition
+**29** solved · 29 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2027-01-01 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-30 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Implement Lasso Regression using ISTA](https://www.deep-ml.com/problems/50) | medium | 2026-12-29 | [solution](problems/0050-implement-lasso-regression-using-ista) |
+| [Implement PReLU Forward and Backward Pass](https://www.deep-ml.com/problems/98) | medium | 2027-01-02 | [solution](problems/0098-implement-prelu-forward-and-backward-pass) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2027-01-01 | [solution](problems/0017-k-means-clustering) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-26 | [solution](problems/0009-matrix-times-matrix) |
 | [Random Forest Fit from Scratch](https://www.deep-ml.com/problems/807) | medium | 2027-01-02 | [solution](problems/0807-random-forest-fit-from-scratch) |
